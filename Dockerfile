@@ -17,7 +17,7 @@ COPY . .
 # Build the dashboard static bundle (final image has no bun, so it must exist here)
 RUN cd dashboard && bun install --frozen-lockfile && cd .. && bash build_dashboard.sh
 
-RUN uv sync --frozen --no-dev
+RUN uv sync --frozen --no-dev --no-install-project
 
 FROM python:$PYTHON_VERSION-slim-bookworm
 COPY --from=builder /code /code

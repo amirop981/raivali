@@ -16,5 +16,8 @@ else
         exit 1
     fi
 
+    # Create owner admin on first boot when ADMIN_USERNAME/ADMIN_PASSWORD are set
+    python bootstrap_admin.py || true
+
     exec python main.py
 fi

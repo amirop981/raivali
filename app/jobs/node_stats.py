@@ -1,6 +1,6 @@
 import asyncio
 
-from RaivaliNodeBridge import RaivaliNode
+from PasarGuardNodeBridge import PasarGuardNode
 
 from app import scheduler
 from app.db import GetDB
@@ -12,7 +12,7 @@ from config import job_settings, runtime_settings, usage_settings
 logger = get_logger("jobs")
 
 
-async def get_stat(id: int, node: RaivaliNode) -> NodeStat:
+async def get_stat(id: int, node: PasarGuardNode) -> NodeStat:
     try:
         stats = await node.get_system_stats()
     except Exception:

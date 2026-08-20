@@ -4,8 +4,8 @@ import json
 import uuid
 
 from nats.aio.subscription import Subscription
-from RaivaliNodeBridge import NodeAPIError
-from RaivaliNodeBridge.common.service_pb2 import User as ProtoUser
+from PasarGuardNodeBridge import NodeAPIError
+from PasarGuardNodeBridge.common.service_pb2 import User as ProtoUser
 
 from app import on_shutdown, on_startup
 from app.core.manager import core_manager

@@ -120,7 +120,11 @@ if __name__ == "__main__":
         if server_settings.uds:
             bind_args["uds"] = server_settings.uds
         else:
+            # Railway terminates TLS at the edge; bind all interfaces so the proxy can reach us.
             ip = check_and_modify_ip(server_settings.host)
+            import os as _os
+            if _os.environ.get("RAILWAY_ENVIRONMENT") or _os.environ.get("PORT"):
+                ip = "0.0.0.0"
 
             logger.warning(f"""
 {click.style("IMPORTANT!", blink=True, bold=True, fg="yellow")}

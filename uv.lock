@@ -791,7 +791,7 @@ wheels = [
 ]
 
 [[package]]
-name = "pasarguard"
+name = "raivali"
 version = "5.2.1"
 source = { virtual = "." }
 dependencies = [

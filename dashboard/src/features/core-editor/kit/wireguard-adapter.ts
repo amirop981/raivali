@@ -1,13 +1,13 @@
-import type { JsonValue } from '@raivali/wireguard-config-kit'
+import type { JsonValue } from '@pasarguard/wireguard-config-kit'
 import {
   createDefaultWireGuardCoreDraft,
   generateWireGuardCoreConfigJsonFromDraft,
   syncWireGuardCoreDraftPublicKey,
   validateWireGuardCoreConfig,
   validateWireGuardCoreDraft,
-} from '@raivali/wireguard-config-kit'
-import type { WireGuardCoreConfig, WireGuardCoreDraft, WireGuardValidationIssue } from '@raivali/wireguard-config-kit'
-import { validateCoreConfig } from '@raivali/core-kit'
+} from '@pasarguard/wireguard-config-kit'
+import type { WireGuardCoreConfig, WireGuardCoreDraft, WireGuardValidationIssue } from '@pasarguard/wireguard-config-kit'
+import { validateCoreConfig } from '@pasarguard/core-kit'
 
 const knownConfigKeys = new Set(['interface_name', 'private_key', 'pre_shared_key', 'listen_port', 'address'])
 

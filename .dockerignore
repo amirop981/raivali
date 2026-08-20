@@ -51,6 +51,3 @@ graphify-out
 # runs because dashboard/build/ already exists), so exclude all source/tooling.
 # Excluding+re-including direct children avoids Docker's "can't re-include a file
 # under an excluded parent directory" limitation.
-dashboard/*
-!dashboard/__init__.py
-!dashboard/build
